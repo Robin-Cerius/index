@@ -687,7 +687,7 @@
   // Lead + berekening naar MailBlue (ActiveCampaign) via verborgen POST naar proc.php — geen API-sleutel nodig
   function sendToMailBlue(d){
     postToMailBlue({ u:'27', f:'27', s:'', c:'0', m:'0', act:'sub', v:'2', or:'9ba4c8c3-f300-4516-9579-370f895a695e',
-      fullname:d.name, email:d.email, customer_account:d.company,
+      fullname:d.name, email:d.email, customer_account:d.company, 'field[8]':d.company,
       'field[1]':d.m2, 'field[2]':d.niveau, 'field[3]':d.onder, 'field[4]':d.boven });
   }
 
